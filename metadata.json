@@ -1,0 +1,8 @@
+{
+  "name": "Coached By Jack Rivers — Links",
+  "description": "Official link-in-bio hub for Coach Jack Rivers featuring free fat-loss tools, 1-1 coaching, the 10-Week Hybrid Plan, and latest YouTube episodes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

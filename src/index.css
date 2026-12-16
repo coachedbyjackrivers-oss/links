@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas-black: #0a0a0a;
+    --surface-charcoal: #16181c;
+    --surface-elevated: #1e2126;
+    --signal-orange: #ff5800;
+    --signal-orange-hover: #ff7400;
+    --signal-orange-deep: #e63b00;
+    --paper-white: #f6f4ef;
+    --ink-dark: #16181c;
+  }
+
+  body {
+    background-color: var(--canvas-black);
+    color: #ffffff;
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+    letter-spacing: 0.01em;
+  }
+}
+
+.font-display {
+  font-family: "Luckiest Guy", cursive, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.font-heading {
+  font-family: "Londrina Solid", sans-serif;
+  letter-spacing: 0.025em;
+}
+
+.font-body {
+  font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+}
+
+.hazard-stripes {
+  background-image: repeating-linear-gradient(
+    -55deg,
+    #ff5800,
+    #ff5800 14px,
+    #16181c 14px 28px
+  );
+}
+
+.hazard-stripes-subtle {
+  background-image: repeating-linear-gradient(
+    -55deg,
+    rgba(255, 88, 0, 0.22),
+    rgba(255, 88, 0, 0.22) 10px,
+    transparent 10px 20px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
