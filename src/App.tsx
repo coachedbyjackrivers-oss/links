@@ -298,7 +298,7 @@ export default function App() {
               Instagram
             </a>
             <a
-              href="https://www.coachedbyjackrivers.com/coaching"
+              href="https://coachedbyjackrivers.netlify.app"
               target="_blank"
               rel="noopener noreferrer"
               className="transition-colors hover:text-white"

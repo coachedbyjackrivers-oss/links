@@ -50,7 +50,7 @@ export const PRIMARY_LINKS: BioLinkItem[] = [
     id: 'coaching',
     title: '1-1 Coaching',
     subtitle: 'More info about coaching',
-    href: 'https://www.coachedbyjackrivers.com/coaching',
+    href: 'https://coachedbyjackrivers.netlify.app',
     variant: 'orange',
     icon: 'user',
   },
